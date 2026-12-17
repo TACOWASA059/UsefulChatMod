@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "usefulchatmod",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${description}",
+  "authors": ["${mod_author}"],
+  "license": "${license}",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.github.tacowasa_059.usefulchatmod.fabric.UsefulChatFabric"],
+    "client": ["com.github.tacowasa_059.usefulchatmod.fabric.UsefulChatFabric"]
+  },
+  "mixins": ["usefulchatmod.mixins.json"],
+  "depends": {"fabricloader": ">=${fabric_loader_version}", "fabric-api": "*", "minecraft": "${minecraft_version}", "java": ">=17"}
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.github.tacowasa_059.usefulchatmod.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "usefulchatmod.refmap.json",
+  "client": ["ChatComponentMixin", "ChatScreenMixin", "ChatScreenAccessor", "ScreenMixin", "GuiGraphicsMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
